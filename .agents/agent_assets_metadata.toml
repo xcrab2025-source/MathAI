@@ -1,0 +1,19 @@
+uploads = []
+
+[[generated]]
+id = "NS3NZvshU0hopO89RysOU"
+uri = "file://artifacts/MathsAI/assets/images/icon.png"
+type = "image"
+title = "MathsAI app icon"
+
+[[outputs]]
+id = "VBji1ZVXQiWFYwmnoz0-n"
+uri = "file://.local/bank-consistency-zero.csv"
+type = "table"
+title = "题库高危不一致清单 (55 道, CSV)"
+
+[[outputs]]
+id = "Y4v4Xx-9IqLYoO7Y2U9A4"
+uri = "file://.local/bank-consistency-report.json"
+type = "unspecified"
+title = "题库一致性完整报告 (JSON)"
